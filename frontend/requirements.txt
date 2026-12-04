@@ -1,0 +1,13 @@
+
+# Frontend Framework
+streamlit
+
+# API Communication
+requests
+
+# Data Processing
+pandas
+numpy
+
+# Data Visualization
+plotly

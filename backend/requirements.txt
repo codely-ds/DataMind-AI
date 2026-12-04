@@ -1,0 +1,45 @@
+
+# Backend Framework
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# Database
+sqlalchemy
+psycopg[binary]
+alembic
+
+# File Upload
+python-multipart
+
+# Data Science
+pandas
+numpy
+scipy
+
+# Machine Learning
+scikit-learn
+shap
+
+# Visualization
+plotly
+
+# Background Processing
+celery
+redis
+
+# Authentication and Security
+python-jose[cryptography]
+passlib[bcrypt]
+email-validator
+
+# HTTP Client
+httpx
+
+# Reporting
+reportlab
+
+# Testing
+pytest
+pytest-cov
