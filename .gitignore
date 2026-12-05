@@ -1,0 +1,42 @@
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+data/processed/*
+data/exports/*
+
+# Models
+models/registry/*
+
+# Reports
+reports/*
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit Secrets
+.streamlit/secrets.toml
+frontend/.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
